@@ -53,14 +53,14 @@ The app will allow a user to create an account with our app, so that the user ma
 1. Create a server that the developers can connect to, and that can connect and receive a user's data from the Steam API.
 2. Create the database and be able to connect to it.
 3. Create the user account feature for the application, allowing a user to create a basic account, and to securely log into the application.
-4. Wire frame the UI and mock the features we wish to implement.
-5. Create the endpoints in the server that allow us to make requests for user data ( such as requesting game data, achievements, inventory.)
-6. Complete the Leaderboard feature.
+4. Create the endpoints in the server that allow us to make requests for user data ( such as requesting game data, achievements, inventory.)
+5. Complete the Leaderboard feature.
 
 ### Front-End
-1. Create the Front-End using React and dummy data.
-2. Connect Front and back ends together.
-3. Style the Front-End UI
+1. Wire frame the UI and mock the features we wish to implement.
+2. Create the Front-End using React and dummy data.
+3. Connect Front and back ends together.
+4. Style the Front-End UI
 
 ### Cloud Services
 
